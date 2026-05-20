@@ -1,4 +1,4 @@
-**🕸️ Quote Web Scraper**
+**🕸️ Web Scraper**
 
 A simple and beginner-friendly Python project that scrapes quotes and author names from a website and stores them in a CSV file.
 
